@@ -1,0 +1,470 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Introduction to React",
+      "slug": "introduction-to-react",
+      "author": "John Doe",
+      "category": "Technology",
+      "description": "This blog is about Introduction to React. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. This is the full content of the blog 'Introduction to React'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFzoBXCJ-Vum-1zuaOcxNJ3bQtOwir_stC3auaINwtfQ&s=10",
+      "publishDate": "2026-02-02",
+      "status": "Published",
+      "tags": [
+        "Technology",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 3,
+      "bookmarked": false
+    },
+    {
+      "id": "2",
+      "title": "Learn JavaScript in 30 Days",
+      "slug": "learn-javascript-in-30-days",
+      "author": "Amit Sharma",
+      "category": "Programming",
+      "description": "This blog is about Learn JavaScript in 30 Days. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. This is the full content of the blog 'Learn JavaScript in 30 Days'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTthgvFujXxucXmWDtGCu3hqxSOFZDPO_zXmdg24WZ7RFtUNEo7DSA1R4j8&s=10",
+      "publishDate": "2026-03-03",
+      "status": "Published",
+      "tags": [
+        "Programming",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 6,
+      "bookmarked": false
+    },
+    {
+      "id": "3",
+      "title": "What is HTML and Why it Matters",
+      "slug": "what-is-html-and-why-it-matters",
+      "author": "Priya Verma",
+      "category": "Web Development",
+      "description": "This blog is about What is HTML and Why it Matters. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. This is the full content of the blog 'What is HTML and Why it Matters'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXMsQMY9t1OrzC7q7nfCaZGtvzPPJ0rr4H1rVqxPr0XlRKZnGnfPvgBlVj&s=10",
+      "publishDate": "2026-04-04",
+      "status": "Published",
+      "tags": [
+        "Web Development",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 9,
+      "bookmarked": false
+    },
+    {
+      "id": "4",
+      "title": "CSS Flexbox Made Easy",
+      "slug": "css-flexbox-made-easy",
+      "author": "Rahul Mehta",
+      "category": "Web Development",
+      "description": "This blog is about CSS Flexbox Made Easy. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. This is the full content of the blog 'CSS Flexbox Made Easy'. ",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/070/678/158/small/concept-of-web-development-with-connecting-icons-and-hand-touching-screen-on-dark-background-photo.jpeg",
+      "publishDate": "2026-05-05",
+      "status": "Draft",
+      "tags": [
+        "Web Development",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 12,
+      "bookmarked": false
+    },
+    {
+      "id": "5",
+      "title": "Top 10 Study Tips for Students",
+      "slug": "top-10-study-tips-for-students",
+      "author": "Sneha Kapoor",
+      "category": "Education",
+      "description": "This blog is about Top 10 Study Tips for Students. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. This is the full content of the blog 'Top 10 Study Tips for Students'. ",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/024/269/342/small/graduation-cap-with-earth-globe-concept-of-global-business-study-abroad-educational-back-to-school-education-in-global-world-study-abroad-business-in-universities-in-worldwide-language-study-photo.jpg",
+      "publishDate": "2026-06-06",
+      "status": "Published",
+      "tags": [
+        "Education",
+        "Blog",
+        "2026"
+      ],
+      "featured": true,
+      "likes": 15,
+      "bookmarked": false
+    },
+    {
+      "id": "6",
+      "title": "How to Stay Productive Everyday",
+      "slug": "how-to-stay-productive-everyday",
+      "author": "Ravi Kumar",
+      "category": "Lifestyle",
+      "description": "This blog is about How to Stay Productive Everyday. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. This is the full content of the blog 'How to Stay Productive Everyday'. ",
+      "image": "https://img.magnific.com/free-photo/slim-beautiful-woman-silhouette-doing-sports-morning-park-doing-yoga_285396-4337.jpg?semt=ais_hybrid&w=740&q=80",
+      "publishDate": "2026-01-07",
+      "status": "Published",
+      "tags": [
+        "Lifestyle",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 18,
+      "bookmarked": true
+    },
+    {
+      "id": "7",
+      "title": "My Trip to Manali",
+      "slug": "my-trip-to-manali",
+      "author": "Anjali Singh",
+      "category": "Travel",
+      "description": "This blog is about My Trip to Manali. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. This is the full content of the blog 'My Trip to Manali'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQkRPG3Spj1f-pYI_5A3XavO-tRopkmdhUettM2lo3pg&s=10",
+      "publishDate": "2026-02-08",
+      "status": "Published",
+      "tags": [
+        "Travel",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 21,
+      "bookmarked": false
+    },
+    {
+      "id": "8",
+      "title": "Benefits of Morning Walk",
+      "slug": "benefits-of-morning-walk",
+      "author": "Karan Patel",
+      "category": "Health",
+      "description": "This blog is about Benefits of Morning Walk. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. This is the full content of the blog 'Benefits of Morning Walk'. ",
+      "image": "https://img.magnific.com/premium-photo/health-png-diverse-hands-wellness-remix-transparent-background_53876-941759.jpg?semt=ais_hybrid&w=740&q=80",
+      "publishDate": "2026-03-09",
+      "status": "Draft",
+      "tags": [
+        "Health",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 24,
+      "bookmarked": false
+    },
+    {
+      "id": "9",
+      "title": "Why I Started Blogging",
+      "slug": "why-i-started-blogging",
+      "author": "Neha Gupta",
+      "category": "Personal",
+      "description": "This blog is about Why I Started Blogging. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. This is the full content of the blog 'Why I Started Blogging'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFwDinY1pVjlXbNarBvwcRPJGUcog--HBTcNnMmmJDfQ&s=10",
+      "publishDate": "2026-04-10",
+      "status": "Published",
+      "tags": [
+        "Personal",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 2,
+      "bookmarked": false
+    },
+    {
+      "id": "10",
+      "title": "Understanding Redux Toolkit",
+      "slug": "understanding-redux-toolkit",
+      "author": "John Doe",
+      "category": "Programming",
+      "description": "This blog is about Understanding Redux Toolkit. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. This is the full content of the blog 'Understanding Redux Toolkit'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFwDinY1pVjlXbNarBvwcRPJGUcog--HBTcNnMmmJDfQ&s=10",
+      "publishDate": "2026-05-11",
+      "status": "Published",
+      "tags": [
+        "Programming",
+        "Blog",
+        "2026"
+      ],
+      "featured": true,
+      "likes": 5,
+      "bookmarked": false
+    },
+    {
+      "id": "11",
+      "title": "Getting Started with Node.js",
+      "slug": "getting-started-with-node.js",
+      "author": "Amit Sharma",
+      "category": "Technology",
+      "description": "This blog is about Getting Started with Node.js. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. This is the full content of the blog 'Getting Started with Node.js'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT58qM559WaY454c0VE9W-dcU7ta4-gTVr_VDcQovg-9w&s=10",
+      "publishDate": "2026-06-12",
+      "status": "Published",
+      "tags": [
+        "Technology",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 8,
+      "bookmarked": false
+    },
+    {
+      "id": "12",
+      "title": "Responsive Design Basics",
+      "slug": "responsive-design-basics",
+      "author": "Priya Verma",
+      "category": "Web Development",
+      "description": "This blog is about Responsive Design Basics. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. This is the full content of the blog 'Responsive Design Basics'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRONrcVPTj5uSg5T_Rtb_eL3OqSsffgPL2Y3f3b3NO6Gg&s=10",
+      "publishDate": "2026-01-13",
+      "status": "Draft",
+      "tags": [
+        "Web Development",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 11,
+      "bookmarked": true
+    },
+    {
+      "id": "13",
+      "title": "Time Management for College Students",
+      "slug": "time-management-for-college-students",
+      "author": "Sneha Kapoor",
+      "category": "Education",
+      "description": "This blog is about Time Management for College Students. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. This is the full content of the blog 'Time Management for College Students'. ",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/007/126/175/small/glowing-lightbulb-with-virtual-brain-on-open-book-and-connection-line-for-reading-and-education-make-smart-or-creative-thinking-idea-concept-photo.jpg",
+      "publishDate": "2026-02-14",
+      "status": "Published",
+      "tags": [
+        "Education",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 14,
+      "bookmarked": false
+    },
+    {
+      "id": "14",
+      "title": "5 Habits of Successful People",
+      "slug": "5-habits-of-successful-people",
+      "author": "Rahul Mehta",
+      "category": "Lifestyle",
+      "description": "This blog is about 5 Habits of Successful People. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. This is the full content of the blog '5 Habits of Successful People'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1BAgYCjIFXMztjWZZgOoAeg7oofzmCEj-Wk3qWN1nUNrEDOyBAChkc2yI&s=10",
+      "publishDate": "2026-03-15",
+      "status": "Published",
+      "tags": [
+        "Lifestyle",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 17,
+      "bookmarked": false
+    },
+    {
+      "id": "15",
+      "title": "Backpacking Through Goa",
+      "slug": "backpacking-through-goa",
+      "author": "Anjali Singh",
+      "category": "Travel",
+      "description": "This blog is about Backpacking Through Goa. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. This is the full content of the blog 'Backpacking Through Goa'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcOIza3XpzapSEq4XK66zV5nnOyaIEVKzZJBBJIxt-_g&s=10",
+      "publishDate": "2026-04-16",
+      "status": "Published",
+      "tags": [
+        "Travel",
+        "Blog",
+        "2026"
+      ],
+      "featured": true,
+      "likes": 20,
+      "bookmarked": false
+    },
+    {
+      "id": "16",
+      "title": "Simple Diet Tips for Beginners",
+      "slug": "simple-diet-tips-for-beginners",
+      "author": "Karan Patel",
+      "category": "Health",
+      "description": "This blog is about Simple Diet Tips for Beginners. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. This is the full content of the blog 'Simple Diet Tips for Beginners'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ3noPFlmvLWuRSfydpuOneGiehz8WEghlCyaFs1ahjw&s=10",
+      "publishDate": "2026-05-17",
+      "status": "Draft",
+      "tags": [
+        "Health",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 23,
+      "bookmarked": false
+    },
+    {
+      "id": "17",
+      "title": "My College Experience",
+      "slug": "my-college-experience",
+      "author": "Neha Gupta",
+      "category": "Personal",
+      "description": "This blog is about My College Experience. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. This is the full content of the blog 'My College Experience'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsA4W6ME2mdu7c06LQgsOEXiK5MYAjM2TurUtLIHKAtA&s=10",
+      "publishDate": "2026-06-18",
+      "status": "Published",
+      "tags": [
+        "Personal",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 1,
+      "bookmarked": false
+    },
+    {
+      "id": "18",
+      "title": "JavaScript Array Methods Explained",
+      "slug": "javascript-array-methods-explained",
+      "author": "John Doe",
+      "category": "Programming",
+      "description": "This blog is about JavaScript Array Methods Explained. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. This is the full content of the blog 'JavaScript Array Methods Explained'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-JLurGzIA5S3oyOzx2w1q2UKccCX9dG_C-5Ap7hWxsA&s=10",
+      "publishDate": "2026-01-19",
+      "status": "Published",
+      "tags": [
+        "Programming",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 4,
+      "bookmarked": true
+    },
+    {
+      "id": "19",
+      "title": "Introduction to REST APIs",
+      "slug": "introduction-to-rest-apis",
+      "author": "Ravi Kumar",
+      "category": "Technology",
+      "description": "This blog is about Introduction to REST APIs. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. This is the full content of the blog 'Introduction to REST APIs'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1t0ewQzKHnmUZj1UQQm82gxZq63Z0fV26Lj7ZOkTsxA&s=10",
+      "publishDate": "2026-02-20",
+      "status": "Published",
+      "tags": [
+        "Technology",
+        "Blog",
+        "2026"
+      ],
+      "featured": false,
+      "likes": 7,
+      "bookmarked": false
+    },
+    {
+      "id": "20",
+      "title": "Building Your First Portfolio Website",
+      "slug": "building-your-first-portfolio-website",
+      "author": "Priya Verma",
+      "category": "Web Development",
+      "description": "This blog is about Building Your First Portfolio Website. Read more to know full details about this topic.",
+      "content": "This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. This is the full content of the blog 'Building Your First Portfolio Website'. ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWBz4MPAoaM64JlOmnI-SwC8NSUjMUhWxdegWLvUnS9A&s=10",
+      "publishDate": "2026-03-21",
+      "status": "Draft",
+      "tags": [
+        "Web Development",
+        "Blog",
+        "2026"
+      ],
+      "featured": true,
+      "likes": 10,
+      "bookmarked": false
+    },
+    {
+      "title": "Alert ",
+      "author": "sakshi pandey",
+      "category": "Lifestyle",
+      "description": "It is about alerting yourself whatever happing in yoir own life...",
+      "content": "hey you pagal kya ho rha h life mei kuch pta hai?? ",
+      "image": "https://picsum.photos/seed/blog3/600/400",
+      "publishDate": "2007-08-25",
+      "tags": [
+        "react"
+      ],
+      "status": "Published",
+      "featured": true,
+      "slug": "alert",
+      "likes": 0,
+      "liked": false,
+      "bookmarked": false,
+      "id": "OdOSREa"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Technology",
+      "description": "Latest updates and articles about technology"
+    },
+    {
+      "id": "2",
+      "name": "Programming",
+      "description": "Tips, tricks and tutorials for programmers"
+    },
+    {
+      "id": "3",
+      "name": "Web Development",
+      "description": "Everything about frontend and backend web dev"
+    },
+    {
+      "id": "4",
+      "name": "Education",
+      "description": "Articles related to learning and study tips"
+    },
+    {
+      "id": "5",
+      "name": "Lifestyle",
+      "description": "Blogs about daily life and productivity"
+    },
+    {
+      "id": "6",
+      "name": "Travel",
+      "description": "Travel guides and experiences"
+    },
+    {
+      "id": "7",
+      "name": "Health",
+      "description": "Health and fitness related posts"
+    },
+    {
+      "id": "8",
+      "name": "Personal",
+      "description": "Personal blogs and stories"
+    },
+    {
+      "name": "Alert ",
+      "description": "sdgfhgjhkl",
+      "id": "0aNtjlQ"
+    }
+  ]
+}
